@@ -1,0 +1,20 @@
+{
+  "name": "task-management-api",
+  "version": "1.0.0",
+  "description": "A dependency-light task management API with asynchronous task processing.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "tasks",
+    "api",
+    "async"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
